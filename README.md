@@ -1,6 +1,6 @@
 # Özgün Oyunlar · Original Games (merkez-ozgun-oyunlar)
 
-Özgün ailenin **merkez uygulaması**: stüdyonun kendi tasarladığı 36 oyunu tek mağaza uygulamasında toplar. Her oyun kendi deposundadır; ortak motor [ozgun-motoru](https://github.com/taktemurr-ops/ozgun-motoru), ortak çekirdek [studio-core](https://github.com/taktemurr-ops/studio-core). Takımyıldız konumları gerçek gök verisine (J2000, yaklaşık) dayanır.
+Özgün ailenin **merkez uygulaması**: stüdyonun kendi tasarladığı 37 oyunu tek mağaza uygulamasında toplar. Her oyun kendi deposundadır; ortak motor [ozgun-motoru](https://github.com/taktemurr-ops/ozgun-motoru), ortak çekirdek [studio-core](https://github.com/taktemurr-ops/studio-core). Takımyıldız konumları gerçek gök verisine (J2000, yaklaşık) dayanır.
 
 | Oyun | Depo |
 |---|---|
@@ -40,5 +40,6 @@
 | Minyatür Boyama | [oyun-minyatur-boyama](https://github.com/taktemurr-ops/oyun-minyatur-boyama) |
 | Kağıt Oyma | [oyun-kagit-oyma](https://github.com/taktemurr-ops/oyun-kagit-oyma) |
 | Kına Deseni | [oyun-kina-deseni](https://github.com/taktemurr-ops/oyun-kina-deseni) |
+| Ebru Sanatı | [oyun-ebru-sanati](https://github.com/taktemurr-ops/oyun-ebru-sanati) |
 
 Test APK: https://github.com/taktemurr-ops/merkez-ozgun-oyunlar/releases/download/test/merkez-ozgun-oyunlar.apk

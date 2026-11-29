@@ -10,6 +10,7 @@ import 'package:oyun_disli_atolyesi/oyun_disli_atolyesi.dart';
 import 'package:oyun_domino_zinciri/oyun_domino_zinciri.dart';
 import 'package:oyun_doner_dunya/oyun_doner_dunya.dart';
 import 'package:oyun_ebru_atolyesi/oyun_ebru_atolyesi.dart';
+import 'package:oyun_ebru_sanati/oyun_ebru_sanati.dart';
 import 'package:oyun_girih_desenleri/oyun_girih_desenleri.dart';
 import 'package:oyun_golge_perdesi/oyun_golge_perdesi.dart';
 import 'package:oyun_gunluk_uclu/oyun_gunluk_uclu.dart';
@@ -122,6 +123,7 @@ final hubConfig = HubConfig(
     kilimDokumaConfig,
     ciniUstasiConfig,
     ebruAtolyesiConfig,
+    ebruSanatiConfig,
     hatIziConfig,
     golgePerdesiConfig,
     kagitKatlamaConfig,
@@ -157,6 +159,7 @@ final hubConfig = HubConfig(
   ],
   starters: ['oyun-gunluk-uclu', 'oyun-kilim-dokuma', 'oyun-isik-yolu'],
   covers: const {
+    'oyun-ebru-sanati': GameCover('ek6marble'),
     'oyun-akvaryum-dengesi': GameCover('aquac'),
     'oyun-bal-petegi': GameCover('honeyc'),
     'oyun-boya-karisimi': GameCover('paintc'),
