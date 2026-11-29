@@ -163,6 +163,10 @@ dependencies:
     git:
       url: https://github.com/taktemurr-ops/oyun-asik-oyunu
       ref: b89761109fca59797def1d0ac65e5a054bed8277
+  oyun_ebru_sanati:
+    git:
+      url: https://github.com/taktemurr-ops/oyun-ebru-sanati
+      ref: 52ce4cffdc923f6580a26347fa1956116f875ca9
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -180,7 +184,7 @@ dependency_overrides:
   ozgun_motoru:
     git:
       url: https://github.com/taktemurr-ops/ozgun-motoru
-      ref: 9dd896c0139fb68a009bd87d24afc71385054554
+      ref: f0955f58b401f0073683d738761241f8c79df42a
 
 dev_dependencies:
   flutter_test:

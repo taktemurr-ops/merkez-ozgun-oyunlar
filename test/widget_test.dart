@@ -9,6 +9,7 @@ void main() {
       'oyun-kilim-dokuma',
       'oyun-cini-ustasi',
       'oyun-ebru-atolyesi',
+      'oyun-ebru-sanati',
       'oyun-hat-izi',
       'oyun-golge-perdesi',
       'oyun-kagit-katlama',
