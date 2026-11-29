@@ -41,6 +41,7 @@ void main() {
       'oyun-minyatur-boyama',
       'oyun-kagit-oyma',
       'oyun-kina-deseni',
+      'oyun-asik-oyunu',
     ]);
     final all = hubConfig.allGames.map((g) => g.gameId).toList();
     expect(all.length, ids.length + 0);

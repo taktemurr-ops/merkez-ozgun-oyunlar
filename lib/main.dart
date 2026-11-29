@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:oyun_akvaryum_dengesi/oyun_akvaryum_dengesi.dart';
+import 'package:oyun_asik_oyunu/oyun_asik_oyunu.dart';
 import 'package:oyun_bal_petegi/oyun_bal_petegi.dart';
 import 'package:oyun_batik_atolyesi/oyun_batik_atolyesi.dart';
 import 'package:oyun_boya_karisimi/oyun_boya_karisimi.dart';
@@ -154,6 +155,7 @@ final hubConfig = HubConfig(
     minyaturBoyamaConfig,
     kagitOymaConfig,
     kinaDeseniConfig,
+    asikOyunuConfig,
   ],
   starters: ['oyun-gunluk-uclu', 'oyun-kilim-dokuma', 'oyun-isik-yolu'],
   covers: const {
@@ -193,6 +195,7 @@ final hubConfig = HubConfig(
     'oyun-minyatur-boyama': GameCover('ek4mini'),
     'oyun-kagit-oyma': GameCover('ek4papel'),
     'oyun-kina-deseni': GameCover('ek4henna'),
+    'oyun-asik-oyunu': GameCover('ek6knuckle'),
   },
   defaultCover: const GameCover('kilimc'),
   sections: [
@@ -380,7 +383,7 @@ final hubConfig = HubConfig(
           'Cơ chế',
           'Mekanismo',
         ],
-        ids: ['oyun-disli-atolyesi', 'oyun-isik-yolu', 'oyun-doner-dunya', 'oyun-domino-zinciri', 'oyun-tren-makasi', 'oyun-kum-saati']),
+        ids: ['oyun-disli-atolyesi', 'oyun-isik-yolu', 'oyun-doner-dunya', 'oyun-domino-zinciri', 'oyun-tren-makasi', 'oyun-kum-saati', 'oyun-asik-oyunu']),
     HubSection(
         title: [
           'Küçük dünyalar',

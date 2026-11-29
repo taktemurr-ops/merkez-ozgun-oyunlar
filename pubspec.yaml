@@ -159,6 +159,10 @@ dependencies:
     git:
       url: https://github.com/taktemurr-ops/oyun-kina-deseni
       ref: ce5b70d455d0deb6b4efb26e5048ccd8342592bc
+  oyun_asik_oyunu:
+    git:
+      url: https://github.com/taktemurr-ops/oyun-asik-oyunu
+      ref: b89761109fca59797def1d0ac65e5a054bed8277
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -176,7 +180,7 @@ dependency_overrides:
   ozgun_motoru:
     git:
       url: https://github.com/taktemurr-ops/ozgun-motoru
-      ref: a932905c6ec37341f81f055d23a487f99c58718a
+      ref: 9dd896c0139fb68a009bd87d24afc71385054554
 
 dev_dependencies:
   flutter_test:
