@@ -8,11 +8,11 @@ Original Games brings 36 games designed by our own studio into one app. Puzzles 
 • Small worlds: Caravan Route, Build a Neighborhood, Aquarium Balance
 
 Highlights
-• 100,000 levels per game; every level is generated and checked against its rules to be solvable.
-• Ten difficulty steps: relaxed early levels, expert challenges later.
-• Hints reveal a correct step; undo and restart are always at hand.
-• Daily and weekly levels, missions, achievements and 33 languages.
-• Plays offline on phones, tablets and the web.
-• No gambling, betting or 18+ content; suitable for all ages.
+• 100,000 levels per game; every level is checked against its rules to be solvable.
+• Ten difficulty steps; the first levels teach the game.
+• A hint shows one correct step; undo and restart are always available.
+• Daily and weekly levels, missions and achievements; 33 languages.
+• Offline on phones, tablets and the web.
+• No gambling, betting or 18+ content; fine for all ages.
 
-Purchases (such as removing ads) apply to every game in the app.
+Purchases such as ad removal cover every game in the app.
