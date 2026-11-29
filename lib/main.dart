@@ -272,7 +272,7 @@ final hubConfig = HubConfig(
           'Thủ công',
           'Sining-kamay',
         ],
-        ids: ['oyun-kilim-dokuma', 'oyun-cini-ustasi', 'oyun-ebru-atolyesi', 'oyun-hat-izi', 'oyun-golge-perdesi', 'oyun-kagit-katlama', 'oyun-kundekari', 'oyun-tezhip', 'oyun-cam-boncuk-firini', 'oyun-comlek-carki', 'oyun-mozaik-restorasyon', 'oyun-kolam-cizgisi', 'oyun-girih-desenleri', 'oyun-batik-atolyesi', 'oyun-minyatur-boyama', 'oyun-kagit-oyma', 'oyun-kina-deseni']),
+        ids: ['oyun-kilim-dokuma', 'oyun-cini-ustasi', 'oyun-ebru-atolyesi', 'oyun-ebru-sanati', 'oyun-hat-izi', 'oyun-golge-perdesi', 'oyun-kagit-katlama', 'oyun-kundekari', 'oyun-tezhip', 'oyun-cam-boncuk-firini', 'oyun-comlek-carki', 'oyun-mozaik-restorasyon', 'oyun-kolam-cizgisi', 'oyun-girih-desenleri', 'oyun-batik-atolyesi', 'oyun-minyatur-boyama', 'oyun-kagit-oyma', 'oyun-kina-deseni']),
     HubSection(
         title: [
           'Halk hikâyeleri',
