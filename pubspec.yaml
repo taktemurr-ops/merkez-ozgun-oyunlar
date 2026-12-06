@@ -13,7 +13,7 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 9107ebe557b32b2ddafc67ef14fad3a490a282ff
+      ref: 3376d1f2712d5c7a9eb375b55df9bc09b9a5f935
   # Merkezdeki oyunlar (her biri kendi deposunda)
   oyun_gunluk_uclu:
     git:
@@ -180,7 +180,7 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 9107ebe557b32b2ddafc67ef14fad3a490a282ff
+      ref: 3376d1f2712d5c7a9eb375b55df9bc09b9a5f935
   ozgun_motoru:
     git:
       url: https://github.com/taktemurr-ops/ozgun-motoru
